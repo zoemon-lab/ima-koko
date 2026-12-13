@@ -1,0 +1,27 @@
+{
+  "name": "イマココ｜今ここ表示",
+  "short_name": "イマココ",
+  "description": "「教科書 p.62 問3」「終わったら ワーク p.20」のように、いまやっている所を教室のうしろからでも読める大きさで映します。数字は＋−やキーで一瞬で変えられ、問題の範囲を入れれば進み具合のマスも。クラスごとに前回の場所をおぼえています",
+  "id": "/ima-koko/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
